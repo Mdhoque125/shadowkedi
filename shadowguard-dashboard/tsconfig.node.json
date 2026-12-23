@@ -1,1 +1,1 @@
-{ "compilerOptions": { "composite":true, "module":"ESNext", "moduleResolution":"Bundler", "allowSyntheticDefaultImports":true }, "include":["vite.config.ts"] }
+{ "compilerOptions": { "composite":true, "skipLibCheck":true, "outDir":"./node_modules/.tmp", "tsBuildInfoFile":"./node_modules/.tmp/tsconfig.node.tsbuildinfo", "module":"ESNext", "moduleResolution":"Bundler", "allowSyntheticDefaultImports":true }, "include":["vite.config.ts"] }

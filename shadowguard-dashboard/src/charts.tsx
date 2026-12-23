@@ -122,7 +122,7 @@ function chartAnimation(duration = 700) {
 /** Creates and tears down a Chart.js instance bound to a canvas, redrawing when data/options change. */
 function useChartInstance<T extends ChartType>(type: T, data: ChartData<T>, options: ChartOptions<T>) {
   const canvasRef = useRef<HTMLCanvasElement>(null);
-  const chartRef = useRef<Chart | null>(null);
+  const chartRef = useRef<Chart<T> | null>(null);
 
   useEffect(() => {
     if (!canvasRef.current) return;
